@@ -53,8 +53,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // Validate the quantity field
         // Ensure it's a number and greater than or equal to 1
-        const quantityValue = parseInt(quantityInput.value, 10);
-        if (isNaN(quantityValue) || quantityValue < 1) {
+        const quantityValue = Number(quantityInput.value);
+        if (!Number.isSafeInteger(quantityValue) || quantityValue < 1) {
             showError(quantityInput, "Please enter a valid quantity of 1 or more.");
             isValid = false;
         } else {
@@ -68,7 +68,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const selectedItemText = itemSelect.options[itemSelect.selectedIndex].text;
             
             // Set the summary message
-            summaryDiv.innerHTML = `Thanks, ${nameValue}! Your order: ${quantityValue} x ${selectedItemText} is confirmed.`;
+            summaryDiv.textContent = `Thanks, ${nameValue}! Your order: ${quantityValue} x ${selectedItemText} is a preview only.`;
             
             // Make the summary visible
             summaryDiv.classList.remove("hidden");

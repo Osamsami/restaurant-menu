@@ -3,13 +3,13 @@
 A static, responsive restaurant menu page featuring a dynamic order form.
 
 ## Live Demo
-Check out the live deployment here: [https://restaurant-menu-six-sage.vercel.app/](https://restaurant-menu-six-sage.vercel.app/)
+Previously listed demo (availability unverified)[https://restaurant-menu-six-sage.vercel.app/](https://restaurant-menu-six-sage.vercel.app/)
 
 ## Features
 - **Menu Display:** Showcases menu items with attractive images and descriptions.
 - **Order Form:** Allows users to select dishes and specify quantities.
 - **Client-Side Validation:** Ensures required fields (like name and minimum quantity) are filled out properly before submission.
-- **Order Summary:** Dynamically displays a confirmation of the order upon successful validation.
+- **Order Summary:** Dynamically displays a local preview (no order is sent) upon successful validation.
 - **Responsive Design:** Adapts smoothly to mobile and desktop screens using modern CSS Flexbox and media queries.
 - **Keyboard Accessibility:** Includes focus states and ARIA labels for improved navigation and screen reader support.
 
